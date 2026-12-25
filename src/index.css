@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+* { font-family:'Inter',system-ui,sans-serif; }
+h1,h2,h3,.display{font-family:'Space Grotesk','Inter',sans-serif}
+html{scroll-behavior:smooth} body{background:#070b14;color:#e2e8f0;overflow-x:hidden}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes grow{from{width:0}}
+.reveal{animation:fadeUp .8s ease both}
+.bar{animation:grow 1.2s ease both}
+.card-img{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.group:hover .card-img{transform:scale(1.06)}
